@@ -1,0 +1,81 @@
+@font-face {
+  font-family: "Custom";
+  src: url("./src/media/NetflixSans-Medium.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Custom;
+  color: white;
+}
+
+body {
+  background-color: black;
+}
+body main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem auto;
+  width: 700px;
+  background-color: #0d1117;
+  border: 1px solid rgba(61, 68, 77, 0.7019607843);
+  border-radius: 10px;
+  padding: 20px;
+  gap: 20px;
+}
+body main .container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+body main .container .content {
+  display: flex;
+  flex-direction: column;
+  height: 140px;
+  background-color: #131820;
+  border: 1px solid rgba(61, 68, 77, 0.7019607843);
+  border-radius: 10px;
+  padding: 10px;
+  gap: 10px;
+}
+body main .container .content .quote_container .quote {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+body main .container .content .quote_container .quote .text {
+  font-size: 1.2rem;
+}
+body main .container .content .quote_container .quote .author {
+  font-weight: 300;
+}
+body main .container .options {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+body main .container .options button {
+  text-align: center;
+  padding: 8px 16px;
+  background-color: #238636;
+  border: none;
+  border-radius: 5px;
+  font-weight: 500;
+  color: white;
+  width: 100%;
+}
+body main .container .options button:hover {
+  cursor: pointer;
+  background-color: #1b662a;
+}
+body main .container .options button:active {
+  background-color: #165322;
+}
+
+/*# sourceMappingURL=index.css.map */

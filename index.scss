@@ -1,0 +1,66 @@
+@use './src/styles/font/font' as *;
+@use './src/styles/global' as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Custom;
+  color: white;
+}
+
+body {
+  background-color: black;
+
+  main {
+    @include flex-column;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem auto;
+    width: 700px;
+    @include base-bg-and-border;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 20px;
+
+    .container {
+      width: 100%;
+      @include flex-column;
+      gap: 20px;
+
+      .content {
+        @include flex-column;
+        height: 140px;
+        background-color: #131820;
+        border: 1px solid #3d444db3;
+        border-radius: 10px;
+        padding: 10px;
+        gap: 10px;
+
+        .quote_container {
+          .quote {
+            @include flex-column;
+            gap: 20px;
+
+            .text {
+              font-size: 1.2rem;
+            }
+
+            .author {
+              font-weight: 300;
+            }
+          }
+        }
+      }
+
+      .options {
+        @include flex-row;
+        gap: 2rem;
+
+        button {
+          @include base-button;
+        }
+      }
+    }
+  }
+}

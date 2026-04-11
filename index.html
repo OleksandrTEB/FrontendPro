@@ -6,10 +6,38 @@
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Frontend Pro</title>
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./index.css">
 </head>
 <body>
 
-<script src="./script.js"></script>
+<main>
+    <div class="header">
+        <h2>Генератор цитат</h2>
+    </div>
+
+    <div class="container">
+        <div class="content">
+            <div class="quote_container">
+                <div class="quote">
+                    <div class="text"></div>
+
+                    <div class="author">
+                        <i></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="current_number"></div>
+        </div>
+
+        <div class="options">
+            <button data-role="back">Попередня</button>
+            <button data-role="random">Випадкова цитата</button>
+            <button data-role="next">Наступна</button>
+        </div>
+    </div>
+</main>
+
+<script type="module" src="index.js"></script>
 </body>
 </html>
