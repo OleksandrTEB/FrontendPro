@@ -1,0 +1,25 @@
+{
+  "name": "frontendpro",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "webpack"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OleksandrTEB/FrontendPro.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/OleksandrTEB/FrontendPro/issues"
+  },
+  "homepage": "https://github.com/OleksandrTEB/FrontendPro#readme",
+  "description": "",
+  "devDependencies": {
+    "css-loader": "^7.1.4",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.106.1",
+    "webpack-cli": "^7.0.2"
+  }
+}

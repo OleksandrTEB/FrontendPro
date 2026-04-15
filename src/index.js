@@ -1,5 +1,6 @@
-import Render from "./src/JS/ui.js";
-import QuotesOperations from "./src/JS/quotesService.js";
+import Render from "./JS/ui.js";
+import QuotesOperations from "./JS/quotesService.js";
+import './index.css';
 
 const myRender = new Render();
 const myQuotesOperations = new QuotesOperations();
