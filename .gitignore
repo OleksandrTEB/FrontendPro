@@ -3,6 +3,9 @@
 *.ipr
 *.iws
 
+Backend/package-lock.json
+Backend/node_modules
+
 .vscode/
 
 .vs/
